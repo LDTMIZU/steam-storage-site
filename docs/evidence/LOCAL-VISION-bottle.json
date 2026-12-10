@@ -1,0 +1,76 @@
+{
+  "model": "onnx-community/mobilenet_v2_1.0_224",
+  "revision": "c5903ea5f5bb219f02c85a778af0fedf14f502d8",
+  "dtype": "q8",
+  "backend": "webgpu",
+  "fallback": "",
+  "inputStats": {
+    "shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "min": -0.8352941274642944,
+    "max": 1,
+    "mean": 0.5489146268952695
+  },
+  "coldMs": 2653.4000000059605,
+  "inferenceMs": 534.8999999910593,
+  "totalMs": 3188.2999999970198,
+  "files": [
+    {
+      "file": "config.json",
+      "bytes": 69787,
+      "bundled": true,
+      "cached": false
+    },
+    {
+      "file": "preprocessor_config.json",
+      "bytes": 408,
+      "bundled": true,
+      "cached": false
+    },
+    {
+      "file": "onnx/model_quantized.onnx",
+      "bytes": 3696179,
+      "bundled": true,
+      "cached": false
+    }
+  ],
+  "worker": true,
+  "results": [
+    {
+      "label": "spotlight, spot",
+      "score": 0.108101487159729
+    },
+    {
+      "label": "chain",
+      "score": 0.04320046678185463
+    },
+    {
+      "label": "lampshade, lamp shade",
+      "score": 0.03504585102200508
+    },
+    {
+      "label": "window shade",
+      "score": 0.026229072362184525
+    },
+    {
+      "label": "balloon",
+      "score": 0.020373603329062462
+    }
+  ],
+  "analysis": {
+    "ratio": 0.48424068767908307,
+    "color": "#4e6f59",
+    "outlineReliable": true,
+    "foregroundFraction": 0.22965542521994134,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "w": 100,
+      "h": 100
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "errors": [],
+  "elapsedToFirstBatchMs": 1473,
+  "final": {
+    "attachmentTargets": [],
+    "design": {
+      "version": 3,
+      "id": "design-72d2555e-ee76-4607-818f-1baf11ea295d",
+      "name": [
+        "门后空间设计",
+        "Behind-door space design"
+      ],
+      "cabinet": {
+        "kind": "wall",
+        "baseKind": "wall",
+        "name": [
+          "门后空间",
+          "Behind-door space"
+        ],
+        "width": 75,
+        "height": 180,
+        "depth": 18,
+        "preset": "behindDoor",
+        "id": "cabinet",
+        "thickness": 2
+      },
+      "shelves": [],
+      "objects": []
+    },
+    "physics": {
+      "engine": "Rapier",
+      "joints": 0,
+      "jointContactsEnabled": true,
+      "elapsed": 0,
+      "bodies": 0,
+      "colliders": 2,
+      "sleeping": [],
+      "poses": [],
+      "running": true
+    },
+    "selected": "cabinet",
+    "ghost": null,
+    "engineering": false,
+    "gizmoVisible": false,
+    "visibleBounds": 0,
+    "issues": [],
+    "orbitEnabled": true,
+    "camera": {
+      "type": "perspective",
+      "fov": 32,
+      "near": 5,
+      "far": 3000,
+      "position": [
+        324.4057962820233,
+        313.028984943891,
+        769.3623170992993
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        90,
+        80
+      ],
+      "sampleScale": {
+        "near": 21.23296331317157,
+        "far": 17.372424528958575
+      },
+      "controlsBound": true
+    },
+    "objects": [],
+    "canvas": [
+      970,
+      870
+    ],
+    "renderer": {
+      "frame": 159,
+      "calls": 11,
+      "triangles": 4402,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 4,
+      "textures": 7
+    }
+  }
+}

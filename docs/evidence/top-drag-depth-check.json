@@ -1,0 +1,9 @@
+{
+  "bits": 24,
+  "distance": 368.68943747203866,
+  "near": 3.686894374720387,
+  "far": 3000,
+  "depthStep": 0.0021948597018895005,
+  "shadowSurfaceSeparation": 0.01574998461916316,
+  "overlaySeparation": 0.009449990771497895
+}

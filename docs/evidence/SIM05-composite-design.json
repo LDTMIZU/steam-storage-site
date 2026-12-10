@@ -1,0 +1,389 @@
+{
+  "version": 3,
+  "id": "cabinet-study",
+  "name": [
+    "开放柜设计",
+    "Open cabinet study"
+  ],
+  "cabinet": {
+    "id": "cabinet",
+    "kind": "cabinet",
+    "width": 80,
+    "height": 120,
+    "depth": 40,
+    "thickness": 2
+  },
+  "shelves": [
+    {
+      "id": "shelf-1",
+      "name": [
+        "层板 01",
+        "Shelf 01"
+      ],
+      "height": 60
+    }
+  ],
+  "objects": [
+    {
+      "type": "box",
+      "name": [
+        "储备盒",
+        "Supply box"
+      ],
+      "size": [
+        30,
+        22,
+        24
+      ],
+      "color": "#7995b6",
+      "category": "objects",
+      "id": "box",
+      "position": [
+        -19,
+        13,
+        3
+      ],
+      "yaw": 0,
+      "fixed": false
+    },
+    {
+      "type": "cylinder",
+      "name": [
+        "圆柱罐",
+        "Canister"
+      ],
+      "size": [
+        18,
+        32,
+        18
+      ],
+      "color": "#91a585",
+      "category": "objects",
+      "id": "cylinder",
+      "position": [
+        20,
+        18,
+        3
+      ],
+      "yaw": 0,
+      "fixed": false
+    },
+    {
+      "type": "ring",
+      "name": [
+        "胶带卷",
+        "Tape roll"
+      ],
+      "size": [
+        22,
+        22,
+        8
+      ],
+      "innerDiameter": 12,
+      "color": "#cca15c",
+      "category": "objects",
+      "id": "ring",
+      "position": [
+        -13,
+        72,
+        5
+      ],
+      "yaw": 0,
+      "fixed": false
+    },
+    {
+      "type": "composite",
+      "category": "objects",
+      "id": "composite-ecc38176-83e7-4c62-ad68-7c558ccb2d97",
+      "name": [
+        "我的三部件水瓶",
+        "我的三部件水瓶"
+      ],
+      "composition": {
+        "schemaVersion": 1,
+        "name": "我的三部件水瓶",
+        "unit": "cm",
+        "dimensionsConfirmed": true,
+        "uncertainties": [
+          "演示尺寸，未从照片测量 / Demonstration dimensions, not photo measurements."
+        ],
+        "components": [
+          {
+            "id": "body",
+            "type": "cylinder",
+            "params": {
+              "radius": 6.5,
+              "height": 32
+            },
+            "position": [
+              0,
+              16,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "color": "#b3d1dd"
+          },
+          {
+            "id": "shoulder",
+            "type": "frustum",
+            "params": {
+              "radiusBottom": 6.5,
+              "radiusTop": 2.8,
+              "height": 6
+            },
+            "position": [
+              0,
+              35,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "color": "#b3d1dd"
+          },
+          {
+            "id": "cap",
+            "type": "cylinder",
+            "params": {
+              "radius": 8,
+              "height": 3
+            },
+            "position": [
+              0,
+              39.5,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "color": "#648fca"
+          }
+        ]
+      },
+      "size": [
+        16,
+        41,
+        16
+      ],
+      "color": "#b3d1dd",
+      "source": {
+        "kind": "example"
+      },
+      "position": [
+        -30,
+        81.5,
+        -10
+      ],
+      "yaw": 0,
+      "fixed": false,
+      "supportId": "shelf-1",
+      "parentId": null,
+      "pending": false
+    },
+    {
+      "type": "composite",
+      "category": "objects",
+      "id": "composite-0a3e1415-d3e2-4d57-bd59-c79f55787aac",
+      "name": [
+        "我的三部件水瓶 副本",
+        "我的三部件水瓶 copy"
+      ],
+      "composition": {
+        "schemaVersion": 1,
+        "name": "我的三部件水瓶",
+        "unit": "cm",
+        "dimensionsConfirmed": true,
+        "uncertainties": [
+          "演示尺寸，未从照片测量 / Demonstration dimensions, not photo measurements."
+        ],
+        "components": [
+          {
+            "id": "body",
+            "type": "cylinder",
+            "params": {
+              "radius": 6.5,
+              "height": 32
+            },
+            "position": [
+              0,
+              16,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "color": "#b3d1dd"
+          },
+          {
+            "id": "shoulder",
+            "type": "frustum",
+            "params": {
+              "radiusBottom": 6.5,
+              "radiusTop": 2.8,
+              "height": 6
+            },
+            "position": [
+              0,
+              35,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "color": "#b3d1dd"
+          },
+          {
+            "id": "cap",
+            "type": "cylinder",
+            "params": {
+              "radius": 8,
+              "height": 3
+            },
+            "position": [
+              0,
+              39.5,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "color": "#648fca"
+          }
+        ]
+      },
+      "size": [
+        16,
+        41,
+        16
+      ],
+      "color": "#b3d1dd",
+      "source": {
+        "kind": "example"
+      },
+      "position": [
+        -14,
+        81.5,
+        -10
+      ],
+      "yaw": 0,
+      "fixed": false,
+      "supportId": "shelf-1",
+      "parentId": null,
+      "pending": false,
+      "connection": null,
+      "connectionId": null,
+      "installation": null
+    },
+    {
+      "type": "composite",
+      "category": "objects",
+      "id": "composite-25b23735-8057-4130-a6d4-300d0d7ea500",
+      "name": [
+        "我的三部件水瓶",
+        "我的三部件水瓶"
+      ],
+      "composition": {
+        "schemaVersion": 1,
+        "name": "我的三部件水瓶",
+        "unit": "cm",
+        "dimensionsConfirmed": true,
+        "uncertainties": [
+          "演示尺寸，未从照片测量 / Demonstration dimensions, not photo measurements."
+        ],
+        "components": [
+          {
+            "id": "body",
+            "type": "cylinder",
+            "params": {
+              "radius": 6.5,
+              "height": 32
+            },
+            "position": [
+              0,
+              16,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "color": "#b3d1dd"
+          },
+          {
+            "id": "shoulder",
+            "type": "frustum",
+            "params": {
+              "radiusBottom": 6.5,
+              "radiusTop": 2.8,
+              "height": 6
+            },
+            "position": [
+              0,
+              35,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "color": "#b3d1dd"
+          },
+          {
+            "id": "cap",
+            "type": "cylinder",
+            "params": {
+              "radius": 8,
+              "height": 3
+            },
+            "position": [
+              0,
+              39.5,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "color": "#648fca"
+          }
+        ]
+      },
+      "size": [
+        16,
+        41,
+        16
+      ],
+      "color": "#b3d1dd",
+      "source": {
+        "kind": "example"
+      },
+      "position": [
+        2,
+        81.5,
+        -10
+      ],
+      "yaw": 0,
+      "fixed": false,
+      "supportId": "shelf-1",
+      "parentId": null,
+      "pending": false
+    }
+  ]
+}

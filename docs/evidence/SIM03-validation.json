@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "browser": "Microsoft Edge (native WebGL)",
+  "entry": "file://simulate.html",
+  "network": "HTTP and HTTPS blocked",
+  "results": [
+    {
+      "test": "stage1",
+      "passed": true,
+      "elapsedMs": 3397,
+      "stdout": "PASS Stage 1: six distinct spaces, drawer dimensions and divider, save-before-switch, deletion from tree/keyboard with input protection, support dependents, undo, no ghost scene entries.",
+      "stderr": ""
+    },
+    {
+      "test": "stage2",
+      "passed": true,
+      "elapsedMs": 4805,
+      "stdout": "PASS Stage 2: 20 recognisable daily model types, four daily categories, matching true geometry envelopes, ordinary editing and deletion, offline WebGL.",
+      "stderr": ""
+    },
+    {
+      "test": "stage3",
+      "passed": true,
+      "elapsedMs": 5419,
+      "stdout": "PASS Stage 3: T-shirt, towel, cable and carton state presets, unchanged IDs/count, true geometry and dimensions, occupancy label, offline transitions.",
+      "stderr": ""
+    },
+    {
+      "test": "stage4",
+      "passed": true,
+      "elapsedMs": 9725,
+      "stdout": "PASS Stage 4: offline embedded Rapier, gravity and desk support, pause/resume, exact restore, horizontal cylinder rolling after impulse, dynamic stacking, open-container entry, keep/undo/save/reload of full poses, dependent deletion without ghost colliders.",
+      "stderr": ""
+    },
+    {
+      "test": "holes",
+      "passed": true,
+      "elapsedMs": 4258,
+      "stdout": "PASS: a real dynamic rod drops within a fixed ring opening and rests on its inner boundary; the hole is not a sealed solid collider. This does not certify a real connection.",
+      "stderr": ""
+    },
+    {
+      "test": "acceptance",
+      "passed": true,
+      "elapsedMs": 8562,
+      "stdout": "PASS: drawer and natural textiles, persistent-ID folding, correct sizes, deleting socks/divider, save-before-space switch, desktop with headphones/cup/coiled cable, real falling, exact restore, full save/reload, bilingual/theme/mobile, unchanged shared files and other pages. Rolling, stacking and open containers passed separately in Stage 4.",
+      "stderr": ""
+    }
+  ]
+}

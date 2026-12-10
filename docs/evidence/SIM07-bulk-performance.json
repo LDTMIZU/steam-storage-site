@@ -1,0 +1,24 @@
+{
+  "metrics": [
+    {
+      "type": "book",
+      "n": 5,
+      "clickToVisibleMs": 81
+    },
+    {
+      "type": "public-bottle-oil",
+      "n": 10,
+      "clickToVisibleMs": 112
+    },
+    {
+      "type": "tissueBox",
+      "n": 20,
+      "clickToVisibleMs": 90
+    }
+  ],
+  "perf": {
+    "meanMs": 16.667415730337083,
+    "p95Ms": 16.800000000000182
+  },
+  "errors": []
+}

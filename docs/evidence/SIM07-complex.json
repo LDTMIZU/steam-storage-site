@@ -1,0 +1,7 @@
+{
+  "sleeping": 30,
+  "bodies": 30,
+  "meanFrameMs": 16.662626262626265,
+  "p95FrameMs": 16.80000000000109,
+  "errors": []
+}

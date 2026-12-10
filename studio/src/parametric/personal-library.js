@@ -1,0 +1,4 @@
+import {validateModel} from './schema.mjs';
+const KEY='storage-studio-my-items-v1';
+export function readMyItems(){const raw=localStorage.getItem(KEY);if(!raw)return [];const data=JSON.parse(raw);if(!Array.isArray(data)||data.length>40)throw Error('个人物品库数据无法读取 / Unable to read My items');return data.map(item=>{if(typeof item.id!=='string'||!['example','manual','ai'].includes(item.source)||typeof item.thumbnail!=='string'||!/^data:image\/png;base64,[a-z0-9+/=]+$/i.test(item.thumbnail))throw Error('个人物品库格式无效 / Invalid My items data');return {...item,model:validateModel(item.model)};});}
+export function storeMyItems(items){if(items.length>40)throw Error('首版最多保存40件物品 / Up to 40 saved items');const raw=JSON.stringify(items);if(raw.length>3500000)throw Error('本地物品库已满，请删除不需要的模板 / Local library is full');localStorage.setItem(KEY,raw);}

@@ -1,0 +1,13 @@
+import {rolldown} from 'rolldown';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const bundle=await rolldown({input:path.join(root,'src/parametric/local-vision/worker.js'),platform:'browser',plugins:[{name:'onnx-webgpu',transform(code,id){return code.replaceAll('import.meta.url',JSON.stringify('https://local-vision.invalid/worker.js')).replaceAll('import.meta',JSON.stringify({url:'https://local-vision.invalid/worker.js'}));},resolveId(id){if(id==='onnxruntime-web')return path.join(root,'node_modules/onnxruntime-web/dist/ort.webgpu.bundle.min.mjs');}}],transform:{define:{'process.env.NODE_ENV':JSON.stringify('production'),'import.meta.url':JSON.stringify('file://local-vision-worker.js')}}});
+const result=await bundle.generate({format:'iife',name:'StorageLocalVisionWorker',minify:true});await bundle.close();
+const js=result.output.find(o=>o.type==='chunk').code;
+const factory=await fs.readFile(path.join(root,'node_modules/@huggingface/transformers/dist/ort-wasm-simd-threaded.jsep.mjs'),'utf8'),wasm=await fs.readFile(path.join(root,'node_modules/@huggingface/transformers/dist/ort-wasm-simd-threaded.jsep.wasm'));
+const modelFiles={};for(const file of ['config.json','preprocessor_config.json','onnx/model_quantized.onnx'])modelFiles[file]=(await fs.readFile(path.join(root,'local-vision-model',file))).toString('base64');
+const source=`const BUNDLED_MODEL_FILES=${JSON.stringify(modelFiles)};const RUNTIME_FACTORY_SOURCE=${JSON.stringify(factory.replaceAll('import.meta.url',JSON.stringify('https://local-vision.invalid/ort-factory.mjs')))};const RUNTIME_WASM_B64=${JSON.stringify(wasm.toString('base64'))};\n${js}`;
+const target=path.resolve(root,'../assets/local-vision');await fs.mkdir(target,{recursive:true});await fs.writeFile(path.join(target,'worker-source.js'),`window.StorageLocalVisionWorkerSource=${JSON.stringify(source)};`);
+console.log(JSON.stringify({workerCodeBytes:Buffer.byteLength(js),bundledWasmBytes:wasm.length,artifactBytes:Buffer.byteLength(source),transformers:'3.8.1'}));

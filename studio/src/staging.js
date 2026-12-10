@@ -1,0 +1,4 @@
+import {rotatedSize} from './rotation';
+export const STAGING_FLOOR=-.6;
+export const outsideTarget=(o,c)=>o.position[2]>c.depth/2+.5||Math.abs(o.position[0])>c.width/2+.5;
+export function stageItem(o,d){const size=rotatedSize(o),width=Math.max(300,size[0]+16),start=d.cabinet.depth/2+25;const occupied=d.objects.filter(p=>p.id!==o.id&&!p.pending).map(p=>({p:p.position,s:rotatedSize(p)}));for(let row=0;row<150;row++)for(let col=0;col<Math.max(1,Math.floor(width/(size[0]+8)));col++){const position=[-width/2+size[0]/2+8+col*(size[0]+8),STAGING_FLOOR+size[1]/2+.15,start+size[2]/2+row*(size[2]+8)];if(!occupied.some(b=>[0,2].every(i=>Math.abs(b.p[i]-position[i])<(b.s[i]+size[i])/2+4)))return {...o,position,pending:false,supportId:'staging-ground',parentId:null,connection:null,installation:null};}return null;}

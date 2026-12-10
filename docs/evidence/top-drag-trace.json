@@ -1,0 +1,524 @@
+[
+  {
+    "frame": 0,
+    "position": [
+      -45,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 1,
+    "position": [
+      -44.5,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 2,
+    "position": [
+      -44,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 3,
+    "position": [
+      -43,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 4,
+    "position": [
+      -42.5,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 5,
+    "position": [
+      -41.5,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 6,
+    "position": [
+      -41,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 7,
+    "position": [
+      -40,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 8,
+    "position": [
+      -39.5,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 9,
+    "position": [
+      -39,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 10,
+    "position": [
+      -38,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 11,
+    "position": [
+      -37.5,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 12,
+    "position": [
+      -36.5,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 13,
+    "position": [
+      -36,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 14,
+    "position": [
+      -35,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 15,
+    "position": [
+      -34.5,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 16,
+    "position": [
+      -34,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  },
+  {
+    "frame": 17,
+    "position": [
+      -33,
+      83,
+      -19
+    ],
+    "camera": {
+      "type": "orthographic",
+      "fov": null,
+      "position": [
+        0,
+        463.7499980125,
+        0.03975000071215006
+      ],
+      "zoom": 1,
+      "target": [
+        0,
+        66.25,
+        0
+      ],
+      "sampleScale": {
+        "near": 56.06060606060605,
+        "far": 56.06060606060605
+      },
+      "controlsBound": true
+    },
+    "issues": []
+  }
+]

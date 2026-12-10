@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "entry": "file:// (HTTP/HTTPS blocked)",
+  "perspectiveFov": 32,
+  "checks": [
+    "near objects appear larger",
+    "three orthographic views keep scale",
+    "control bindings and true picking",
+    "actual axis drag",
+    "orbit zoom pan",
+    "responsive fit",
+    "physics view switching and exact restore"
+  ],
+  "errors": []
+}

@@ -1,0 +1,65 @@
+{
+  "model": "onnx-community/mobilenet_v2_1.0_224",
+  "revision": "c5903ea5f5bb219f02c85a778af0fedf14f502d8",
+  "dtype": "q8",
+  "backend": "webgpu",
+  "fallback": "",
+  "coldMs": 2679,
+  "inferenceMs": 578.5,
+  "totalMs": 3257.5,
+  "files": [
+    {
+      "file": "config.json",
+      "bytes": 69787,
+      "bundled": true,
+      "cached": false
+    },
+    {
+      "file": "preprocessor_config.json",
+      "bytes": 408,
+      "bundled": true,
+      "cached": false
+    },
+    {
+      "file": "onnx/model_quantized.onnx",
+      "bytes": 3696179,
+      "bundled": true,
+      "cached": false
+    }
+  ],
+  "worker": true,
+  "results": [
+    {
+      "label": "chain",
+      "score": 0.05523017793893814
+    },
+    {
+      "label": "spotlight, spot",
+      "score": 0.0440983884036541
+    },
+    {
+      "label": "jellyfish",
+      "score": 0.03214694559574127
+    },
+    {
+      "label": "balloon",
+      "score": 0.028648870065808296
+    },
+    {
+      "label": "lampshade, lamp shade",
+      "score": 0.023341801017522812
+    }
+  ],
+  "analysis": {
+    "ratio": 1.1370716510903427,
+    "color": "#a9aaa8",
+    "outlineReliable": true,
+    "foregroundFraction": 0.36519949776785715,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "w": 100,
+      "h": 100
+    }
+  }
+}

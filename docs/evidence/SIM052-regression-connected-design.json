@@ -1,0 +1,308 @@
+{
+  "version": 3,
+  "id": "cabinet-study",
+  "name": [
+    "未命名设计",
+    "Untitled design"
+  ],
+  "cabinet": {
+    "id": "cabinet",
+    "kind": "cabinet",
+    "width": 80,
+    "height": 120,
+    "depth": 40,
+    "thickness": 2
+  },
+  "shelves": [],
+  "objects": [
+    {
+      "type": "hook",
+      "name": [
+        "挂钩 01",
+        "Hook 01"
+      ],
+      "size": [
+        5,
+        12,
+        8
+      ],
+      "color": "#a1acb5",
+      "category": "connectors",
+      "id": "hook-dbf1cf19-fb40-41da-b889-c9ead33d6a3c",
+      "position": [
+        -32,
+        110,
+        -14
+      ],
+      "yaw": 0,
+      "fixed": false,
+      "pending": false,
+      "supportId": null,
+      "connection": null,
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "installation": {
+        "targetId": "cabinet",
+        "surfaceId": "back",
+        "anchor": [
+          -32,
+          110,
+          -18
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "type": "scissors",
+      "name": [
+        "剪刀 01",
+        "Scissors 01"
+      ],
+      "group": "office",
+      "size": [
+        11,
+        2,
+        22
+      ],
+      "color": "#7c99af",
+      "category": "objects",
+      "id": "scissors-4b8128ed-6b27-4066-aa80-045ed24af4c9",
+      "position": [
+        -29.263959390862944,
+        101.46229116728527,
+        -10.439560439560438
+      ],
+      "yaw": 0,
+      "fixed": false,
+      "supportId": null,
+      "parentId": null,
+      "pending": false,
+      "quaternion": [
+        -0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "connectionId": "hook-dbf1cf19-fb40-41da-b889-c9ead33d6a3c",
+      "connection": {
+        "targetId": "hook-dbf1cf19-fb40-41da-b889-c9ead33d6a3c",
+        "type": "hook-through-opening",
+        "site": "handle-hole",
+        "relativePosition": [
+          2.7360406091370564,
+          -8.537708832714728,
+          3.560439560439562
+        ],
+        "relativeQuaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "aperture": 3.573604060913706,
+        "thickness": 0.8500000000000001
+      }
+    },
+    {
+      "type": "rod",
+      "name": [
+        "挂杆 01",
+        "Rod 01"
+      ],
+      "size": [
+        30,
+        2,
+        2
+      ],
+      "color": "#a1acb5",
+      "category": "connectors",
+      "id": "rod-049599eb-c543-4347-a494-24de3cec546e",
+      "position": [
+        -22,
+        110,
+        -3
+      ],
+      "yaw": 0,
+      "fixed": false,
+      "pending": false,
+      "supportId": null,
+      "connection": null,
+      "quaternion": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ],
+      "installation": {
+        "targetId": "cabinet",
+        "surfaceId": "back",
+        "anchor": [
+          -22,
+          110,
+          -18
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "type": "tape",
+      "name": [
+        "胶带 01",
+        "Tape 01"
+      ],
+      "group": "office",
+      "size": [
+        10,
+        10,
+        5
+      ],
+      "innerDiameter": 5,
+      "color": "#c7a363",
+      "category": "objects",
+      "id": "tape-a5d85f50-5047-4125-bd5b-bb8c1378b54f",
+      "position": [
+        -22,
+        108.56,
+        1.5
+      ],
+      "yaw": 0,
+      "fixed": false,
+      "supportId": null,
+      "parentId": null,
+      "pending": false,
+      "quaternion": [
+        0,
+        1.1102230246251565e-16,
+        0,
+        1
+      ],
+      "connectionId": "rod-049599eb-c543-4347-a494-24de3cec546e",
+      "connection": {
+        "targetId": "rod-049599eb-c543-4347-a494-24de3cec546e",
+        "type": "shaft-through-hole",
+        "site": "centre-hole",
+        "relativePosition": [
+          4.5,
+          -1.4399999999999977,
+          8.881784197001252e-16
+        ],
+        "relativeQuaternion": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865475
+        ],
+        "aperture": 5,
+        "thickness": 2
+      }
+    },
+    {
+      "type": "hook",
+      "name": [
+        "挂钩 02",
+        "Hook 02"
+      ],
+      "size": [
+        5,
+        12,
+        8
+      ],
+      "color": "#a1acb5",
+      "category": "connectors",
+      "id": "hook-d6558c3e-d20d-4a5c-9544-f0cb255797be",
+      "position": [
+        15,
+        90,
+        -14
+      ],
+      "yaw": 0,
+      "fixed": false,
+      "pending": false,
+      "supportId": null,
+      "connection": null,
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "installation": {
+        "targetId": "cabinet",
+        "surfaceId": "back",
+        "anchor": [
+          15,
+          90,
+          -18
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "type": "headphones",
+      "name": [
+        "耳机 01",
+        "Headphones 01"
+      ],
+      "group": "digital",
+      "size": [
+        20,
+        21,
+        9
+      ],
+      "color": "#87939d",
+      "category": "objects",
+      "id": "headphones-abd445d1-938a-4484-ab0f-85761eb7c399",
+      "position": [
+        15,
+        81.24177543698954,
+        -10.439560439560438
+      ],
+      "yaw": 0,
+      "fixed": false,
+      "supportId": null,
+      "parentId": null,
+      "pending": false,
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "connectionId": "hook-d6558c3e-d20d-4a5c-9544-f0cb255797be",
+      "connection": {
+        "targetId": "hook-d6558c3e-d20d-4a5c-9544-f0cb255797be",
+        "type": "hook-through-opening",
+        "site": "headband",
+        "relativePosition": [
+          0,
+          -8.758224563010458,
+          3.560439560439562
+        ],
+        "relativeQuaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "aperture": 10.999999999999998,
+        "thickness": 0.8500000000000001
+      }
+    }
+  ]
+}

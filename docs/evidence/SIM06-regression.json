@@ -1,0 +1,103 @@
+{
+  "passed": [
+    "oversize rollback",
+    "shelf add",
+    "engineering toggle",
+    "drawer switch",
+    "Tshirt and towel states with same IDs",
+    "curved release and dynamic physics"
+  ],
+  "ghost": [
+    0.0003564641042834702,
+    13.60373353343853,
+    0.923575454783458
+  ],
+  "design": {
+    "version": 3,
+    "id": "curved",
+    "name": [
+      "曲面尝试",
+      "Curved release"
+    ],
+    "cabinet": {
+      "id": "cabinet",
+      "kind": "drawer",
+      "width": 80,
+      "height": 30,
+      "depth": 50,
+      "thickness": 2
+    },
+    "shelves": [],
+    "objects": [
+      {
+        "id": "curve",
+        "type": "cylinder",
+        "size": [
+          10,
+          30,
+          10
+        ],
+        "position": [
+          0.0013021308404859155,
+          6.976792961359024,
+          2.971474267542362
+        ],
+        "name": [
+          "curve",
+          "curve"
+        ],
+        "category": "objects",
+        "color": "#94a5b0",
+        "yaw": 0,
+        "fixed": false,
+        "quaternion": [
+          0.20747703313827515,
+          -0.20777659118175507,
+          0.676049530506134,
+          0.6758249402046204
+        ],
+        "simulationPose": true,
+        "supportId": null,
+        "parentId": null
+      },
+      {
+        "id": "drop",
+        "type": "box",
+        "size": [
+          5,
+          3,
+          5
+        ],
+        "position": [
+          1.7787333577871323,
+          4.6124715358018875,
+          15.294565260410309
+        ],
+        "name": [
+          "drop",
+          "drop"
+        ],
+        "category": "objects",
+        "color": "#94a5b0",
+        "yaw": 0,
+        "fixed": false,
+        "quaternion": [
+          0.9607831835746765,
+          -0.014552684500813484,
+          0.05138057470321655,
+          0.27211055159568787
+        ],
+        "simulationPose": true,
+        "supportId": null,
+        "parentId": null
+      }
+    ]
+  },
+  "env": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "platform": "Win32",
+    "logicalProcessors": 24,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Ti Laptop GPU (0x00002F18) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "errors": []
+}

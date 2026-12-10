@@ -1,0 +1,22 @@
+{
+  "model": "onnx-community/mobilenet_v2_1.0_224",
+  "revision": "c5903ea5f5bb219f02c85a778af0fedf14f502d8",
+  "downloadSource": "https://hf-mirror.com/",
+  "files": [
+    {
+      "file": "config.json",
+      "bytes": 69787,
+      "sha256": "03a616e64c6ddd4c5b83a73eb7b486e5709e5cfedeff49e5acb586c19c527736"
+    },
+    {
+      "file": "preprocessor_config.json",
+      "bytes": 408,
+      "sha256": "da177c827eb07a2cd6e3fa34e2351ab8ef668939d824d9c242b0cc7a1dfc740a"
+    },
+    {
+      "file": "onnx/model_quantized.onnx",
+      "bytes": 3696179,
+      "sha256": "fa1251c88a258b3f897bf3718f224e29956206a6878f8651d29e474bbff23630"
+    }
+  ]
+}

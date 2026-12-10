@@ -1,0 +1,31 @@
+# 依赖与构建缓存
+node_modules/
+.vite/
+dist/
+build/
+
+# 临时文件与浏览器缓存
+tmp/
+.screenshots/
+
+# 超大文献 PDF 仅在本地保留，不进仓库
+知识库/文献/Mindstorms_Papert_1980.pdf
+
+# 历史版本备份已移至项目外，仅保留索引说明
+prototype-versions/*
+!prototype-versions/README.md
+
+# 本地工作记录
+.workbuddy/
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+*.log
+
+# 私密配置
+.env
+.env.*
+*.pem
+id_rsa*
+credentials*

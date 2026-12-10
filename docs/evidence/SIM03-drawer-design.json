@@ -1,0 +1,111 @@
+{
+  "version": 3,
+  "id": "design-30b7a34d-0c4b-499e-9fef-4fdce0a7c786",
+  "name": [
+    "抽屉设计",
+    "Drawer design"
+  ],
+  "cabinet": {
+    "kind": "drawer",
+    "name": [
+      "抽屉",
+      "Drawer"
+    ],
+    "width": 100,
+    "height": 22,
+    "depth": 60,
+    "id": "cabinet",
+    "thickness": 2
+  },
+  "shelves": [],
+  "objects": [
+    {
+      "type": "tshirt",
+      "name": [
+        "T恤 01",
+        "T-shirt 01"
+      ],
+      "group": "textiles",
+      "size": [
+        28,
+        7,
+        24
+      ],
+      "state": "folded",
+      "states": [
+        {
+          "id": "loose",
+          "name": [
+            "自然散放",
+            "Loose"
+          ],
+          "size": [
+            55,
+            6,
+            48
+          ]
+        },
+        {
+          "id": "folded",
+          "name": [
+            "折叠",
+            "Folded"
+          ],
+          "size": [
+            28,
+            7,
+            24
+          ]
+        }
+      ],
+      "color": "#9eafbd",
+      "category": "objects",
+      "id": "tshirt-5da7ed68-d58f-4481-bfa4-3e8a9a9138e8",
+      "position": [
+        -23,
+        5.5,
+        -5
+      ],
+      "yaw": 0,
+      "fixed": false,
+      "supportId": null,
+      "previousSize": [
+        55,
+        6,
+        48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "parentId": null
+    },
+    {
+      "type": "trousers",
+      "name": [
+        "裤子 01",
+        "Trousers 01"
+      ],
+      "group": "textiles",
+      "size": [
+        32,
+        5,
+        54
+      ],
+      "color": "#7f8e9c",
+      "category": "objects",
+      "id": "trousers-88db2c12-0797-4df0-a453-8f36d320c2b2",
+      "position": [
+        22,
+        4.5,
+        0
+      ],
+      "yaw": 0,
+      "fixed": false,
+      "supportId": null,
+      "parentId": null
+    }
+  ]
+}

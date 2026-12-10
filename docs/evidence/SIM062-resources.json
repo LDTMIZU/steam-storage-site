@@ -1,0 +1,93 @@
+{
+  "before": {
+    "geometries": 11,
+    "textures": 7
+  },
+  "after": {
+    "geometries": 11,
+    "textures": 7
+  },
+  "samples": [
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    },
+    {
+      "geometries": 11,
+      "textures": 7
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,995 @@
+{
+  "mirrorCommit": "910146fb1a9e598f9eafd3bf0fa6ef8294d5f693",
+  "models": [
+    {
+      "id": "bag",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-bag.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/bag.glb",
+      "gitBlob": "6aa5459a0135a51aeb771b814985b68516b67559",
+      "bytes": 17148,
+      "sha256": "9e6dbed700ba195f7b55b4b19c13dd2ffe78a10c3f0092b0081c5fe72a6d6199",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-bag",
+        "name": [
+          "食品纸袋",
+          "Paper food bag"
+        ],
+        "defaultSizeCm": [
+          16,
+          24,
+          10
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 120,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "bear",
+      "pack": "furniture-kit",
+      "path": "assets/models/kenney/furniture-kit-bear.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/furniture-kit/bear.glb",
+      "gitBlob": "fb268bf7ee28e3c657f4563a00aeb52a87b3c04e",
+      "bytes": 11884,
+      "sha256": "fd87c08f81dcd652b1f7f61afae9d1f040fa1322ac4ddda6f543ed423b954aed",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "workbench": {
+        "type": "public-bear",
+        "name": [
+          "玩具熊",
+          "Toy bear"
+        ],
+        "defaultSizeCm": [
+          22,
+          32,
+          18
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 45,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "bottle-oil",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-bottle-oil.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/bottle-oil.glb",
+      "gitBlob": "09ca2ea87c231a59a4f659213e1d45da89433c1b",
+      "bytes": 21232,
+      "sha256": "79dfca092185a696434f560ab626377ccf357ce6073c87f8e256c718d1a9e085",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-bottle-oil",
+        "name": [
+          "食用油瓶",
+          "Oil bottle"
+        ],
+        "defaultSizeCm": [
+          7,
+          25,
+          7
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 700,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "bowl",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-bowl.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/bowl.glb",
+      "gitBlob": "28377e1ceff70380a07f42d097690e313a0fd3ea",
+      "bytes": 17080,
+      "sha256": "cdfedca671dadfed19229881ba9afd4b544d2ba60dbba1f5a24071abc59d7c58",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-bowl",
+        "name": [
+          "餐碗",
+          "Bowl"
+        ],
+        "defaultSizeCm": [
+          16,
+          7,
+          16
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 900,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "bowl",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "can",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-can.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/can.glb",
+      "gitBlob": "347ca28ebd7823662c7db9ecdccf4a56824c175c",
+      "bytes": 24444,
+      "sha256": "25b1882feccd99ba82ad39334f2bdbc05e931d3f91de173f9b5a855fec4ecf5c",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-can",
+        "name": [
+          "罐头",
+          "Food can"
+        ],
+        "defaultSizeCm": [
+          8,
+          12,
+          8
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 650,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "cylinder",
+        "flatTop": true,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "cardboardboxclosed",
+      "pack": "furniture-kit",
+      "path": "assets/models/kenney/furniture-kit-cardboardboxclosed.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/furniture-kit/cardboardboxclosed.glb",
+      "gitBlob": "923e2359c0bc07cf22285f351fc98dce563f66da",
+      "bytes": 5400,
+      "sha256": "4af079dca52960912764574950f0549ff2ae1224b3db1528718629473a2d5d81",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "workbench": {
+        "type": "public-cardboardboxclosed",
+        "name": [
+          "封口纸箱",
+          "Sealed cardboard box"
+        ],
+        "defaultSizeCm": [
+          30,
+          25,
+          28
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 70,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": true,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "cardboardboxopen",
+      "pack": "furniture-kit",
+      "path": "assets/models/kenney/furniture-kit-cardboardboxopen.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/furniture-kit/cardboardboxopen.glb",
+      "gitBlob": "3ebbf0001f792f2ac79c6860a9cd5a159ede7169",
+      "bytes": 5404,
+      "sha256": "960da412564774c75e7b32f9af0100895e1edb877fc1e70dd34ee2422a2196d4",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "workbench": {
+        "type": "public-cardboardboxopen",
+        "name": [
+          "开口纸箱",
+          "Open cardboard box"
+        ],
+        "defaultSizeCm": [
+          32,
+          25,
+          30
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 70,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "openbox",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "carton",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-carton.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/carton.glb",
+      "gitBlob": "9d166cdbb6dffafd5f66c87de5201381b599b364",
+      "bytes": 20096,
+      "sha256": "46837f723ee6fcc6c8ec573094c75e3228b67c2c20cd8d3d385781e1f65ee947",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-carton",
+        "name": [
+          "饮品纸盒",
+          "Drink carton"
+        ],
+        "defaultSizeCm": [
+          7,
+          20,
+          7
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 500,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "chocolate-wrapper",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-chocolate-wrapper.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/chocolate-wrapper.glb",
+      "gitBlob": "ac456d290572ccbcd33ffa49449314552a542a37",
+      "bytes": 22452,
+      "sha256": "c63cfc38a2692b67da8b175bd430d3b173896b7d98ad13ff6b956fa856738c48",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-chocolate-wrapper",
+        "name": [
+          "包装巧克力",
+          "Wrapped chocolate"
+        ],
+        "defaultSizeCm": [
+          8,
+          1.8,
+          18
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 400,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": true,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "computerkeyboard",
+      "pack": "furniture-kit",
+      "path": "assets/models/kenney/furniture-kit-computerkeyboard.glb",
+      "download": "https://cdn.jsdelivr.net/gh/Hidencod/tge-assets@910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/furniture-kit/computerkeyboard.glb",
+      "gitBlob": "77e5b4fc0d2d4c748173068f8ec325497f3c9011",
+      "bytes": 3476,
+      "sha256": "9d9135789de2120e9f41ce3f0a56dd1b15f40adcc7888739bb842a2d820da322",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "workbench": {
+        "type": "public-computerkeyboard",
+        "name": [
+          "键盘",
+          "Keyboard"
+        ],
+        "defaultSizeCm": [
+          44,
+          2.5,
+          15
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 300,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": true,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "cutting-board",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-cutting-board.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/cutting-board.glb",
+      "gitBlob": "8002628c2b22e761c46d1c80605181df34f7eb43",
+      "bytes": 21388,
+      "sha256": "413a6371894e07ec2367a7ba1614cc979eb4c717001efa68a613f19b75926c8f",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-cutting-board",
+        "name": [
+          "砧板",
+          "Cutting board"
+        ],
+        "defaultSizeCm": [
+          22,
+          2,
+          34
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 450,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": true,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "frying-pan",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-frying-pan.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/frying-pan.glb",
+      "gitBlob": "9577e4e5d3602aa3b31d71c367d63c78af1f27e8",
+      "bytes": 29952,
+      "sha256": "dbd6f6185dd40b983ebb828998d1e3002339f5db75786af528c54b5ea8293afc",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-frying-pan",
+        "name": [
+          "平底锅",
+          "Frying pan"
+        ],
+        "defaultSizeCm": [
+          25,
+          5,
+          43
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 950,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "pan",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "glass",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-glass.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/glass.glb",
+      "gitBlob": "0a4f2f1844b0d0e95b3145f59b5a35ef2f5f505b",
+      "bytes": 14956,
+      "sha256": "c7f74224b8880f79e3d08869c2ff08f2d955e65b501998f41ba5bcf4ec78b3c4",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-glass",
+        "name": [
+          "玻璃杯",
+          "Drinking glass"
+        ],
+        "defaultSizeCm": [
+          8,
+          14,
+          8
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 1200,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "glass",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "honey",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-honey.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/honey.glb",
+      "gitBlob": "3970c5ca45b4f5b5bc4f54ad34230a04757ac1b8",
+      "bytes": 25628,
+      "sha256": "a22f9046ffa153fb06f971b611489527740b817e739c5eae44d59eb171771989",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-honey",
+        "name": [
+          "蜂蜜罐",
+          "Honey jar"
+        ],
+        "defaultSizeCm": [
+          9,
+          14,
+          9
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 650,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": true,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "knife-block",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-knife-block.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/knife-block.glb",
+      "gitBlob": "e4ef58f86a30d86a755fd28001b0691fc40ec944",
+      "bytes": 30888,
+      "sha256": "5d5112da7ae75fe1a4a2e858a7332f51ab460be17feacee4e1871e92ee5a9b1b",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-knife-block",
+        "name": [
+          "刀具架",
+          "Knife block"
+        ],
+        "defaultSizeCm": [
+          15,
+          30,
+          13
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 450,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "lamproundtable",
+      "pack": "furniture-kit",
+      "path": "assets/models/kenney/furniture-kit-lamproundtable.glb",
+      "download": "https://cdn.jsdelivr.net/gh/Hidencod/tge-assets@910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/furniture-kit/lamproundtable.glb",
+      "gitBlob": "53776bc3e72a8bd09d96a227adb959153e00debe",
+      "bytes": 6604,
+      "sha256": "75bb644caaa3da003b4fcad7a931722dd61cd2858aab70cf660021d5061fa1b2",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "workbench": {
+        "type": "public-lamproundtable",
+        "name": [
+          "台灯",
+          "Table lamp"
+        ],
+        "defaultSizeCm": [
+          22,
+          38,
+          22
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 200,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "laptop",
+      "pack": "furniture-kit",
+      "path": "assets/models/kenney/furniture-kit-laptop.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/furniture-kit/laptop.glb",
+      "gitBlob": "5a30fe5caac134e2c14aa9ee50a258bc11e456ba",
+      "bytes": 5540,
+      "sha256": "5fa8a1f4a71ab8d82ef64da77a6973ffd350c6d4557516069a4ffd4bb8d808af",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "workbench": {
+        "type": "public-laptop",
+        "name": [
+          "笔记本电脑",
+          "Laptop"
+        ],
+        "defaultSizeCm": [
+          33,
+          23,
+          24
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 300,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "pepper-mill",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-pepper-mill.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/pepper-mill.glb",
+      "gitBlob": "31055728a7f25a9aa34a7763daaf25cd35f97ab0",
+      "bytes": 36404,
+      "sha256": "68154432072d82d62775c59e9631c325fdda375e487874fcfa64f60bd952b547",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-pepper-mill",
+        "name": [
+          "胡椒研磨器",
+          "Pepper mill"
+        ],
+        "defaultSizeCm": [
+          7,
+          23,
+          7
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 500,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "pillow",
+      "pack": "furniture-kit",
+      "path": "assets/models/kenney/furniture-kit-pillow.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/furniture-kit/pillow.glb",
+      "gitBlob": "fdd1e10ba99257f89202549431a7617c848589fe",
+      "bytes": 5044,
+      "sha256": "6fae7c190d0b676ef3efd35e5178cef21dffb5c80e1257d8b537ad424da0e5f6",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "workbench": {
+        "type": "public-pillow",
+        "name": [
+          "靠垫",
+          "Cushion"
+        ],
+        "defaultSizeCm": [
+          38,
+          12,
+          38
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 30,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "plate",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-plate.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/plate.glb",
+      "gitBlob": "4b0db4357f090fff180fbd3b853df828d1189330",
+      "bytes": 19216,
+      "sha256": "3181b14d2ee0fd67e3320097d56f8aad75caa94dab0fba828187445b1945245a",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-plate",
+        "name": [
+          "餐盘",
+          "Plate"
+        ],
+        "defaultSizeCm": [
+          24,
+          2.5,
+          24
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 1000,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "plate",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "pot",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-pot.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/pot.glb",
+      "gitBlob": "3f500c4ec71e681fc4efb3d5ac72567c6e8f6a39",
+      "bytes": 29640,
+      "sha256": "2a7fef212e994a570dca50cb21d73b62fe9d8b6618339ee29fa2e0e4be8909b3",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-pot",
+        "name": [
+          "汤锅",
+          "Cooking pot"
+        ],
+        "defaultSizeCm": [
+          32,
+          17,
+          25
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 700,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "pot",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "radio",
+      "pack": "furniture-kit",
+      "path": "assets/models/kenney/furniture-kit-radio.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/furniture-kit/radio.glb",
+      "gitBlob": "6a810e8a7fcbd0386a46bbf82a05213ff223ff29",
+      "bytes": 25020,
+      "sha256": "1ba93d6ba6f049750853b4652b92f286f2898e527695a0705b75cc7615897fed",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "workbench": {
+        "type": "public-radio",
+        "name": [
+          "收音机",
+          "Radio"
+        ],
+        "defaultSizeCm": [
+          25,
+          15,
+          10
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 300,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": true,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "rollingpin",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-rollingpin.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/rollingpin.glb",
+      "gitBlob": "b68d643d48548548313ebe785d5e879f12067992",
+      "bytes": 25048,
+      "sha256": "04bfb08275071c83932b1ee4ce0a44b064b48d2f833a815ff6b8c24dc185021f",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-rollingpin",
+        "name": [
+          "擀面杖",
+          "Rolling pin"
+        ],
+        "defaultSizeCm": [
+          5,
+          5,
+          40
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 450,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "shaker-salt",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-shaker-salt.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/shaker-salt.glb",
+      "gitBlob": "5279d993aa46427c8a229f17ea05ffb8a580b566",
+      "bytes": 22532,
+      "sha256": "44a6178171b93ea70ba85aba4101cbb0774493be1edacdcfb6961f0464ce8f89",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-shaker-salt",
+        "name": [
+          "盐罐",
+          "Salt shaker"
+        ],
+        "defaultSizeCm": [
+          6,
+          11,
+          6
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 800,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": true,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "soda-bottle",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-soda-bottle.glb",
+      "download": "https://cdn.jsdelivr.net/gh/Hidencod/tge-assets@910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/soda-bottle.glb",
+      "gitBlob": "6dea17f5ccfb18356e3643ca6cb3b371b0dd2144",
+      "bytes": 22064,
+      "sha256": "76bf603f22df7fda7fd7262f719847b3a045fa51822ae0002deaf704570bacd7",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-soda-bottle",
+        "name": [
+          "饮料瓶",
+          "Drink bottle"
+        ],
+        "defaultSizeCm": [
+          7,
+          23,
+          7
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 600,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "speaker",
+      "pack": "furniture-kit",
+      "path": "assets/models/kenney/furniture-kit-speaker.glb",
+      "download": "https://cdn.jsdelivr.net/gh/Hidencod/tge-assets@910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/furniture-kit/speaker.glb",
+      "gitBlob": "2d259cedf89d98413d565a3bbc41dee2d6fbeb9b",
+      "bytes": 15744,
+      "sha256": "78230b9fb382a937cb19e4bf7556ee9402d33ac80b1baaee2d2eb89493cfa1fc",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "workbench": {
+        "type": "public-speaker",
+        "name": [
+          "音箱",
+          "Speaker"
+        ],
+        "defaultSizeCm": [
+          18,
+          30,
+          20
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 300,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": true,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "toaster",
+      "pack": "furniture-kit",
+      "path": "assets/models/kenney/furniture-kit-toaster.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/furniture-kit/toaster.glb",
+      "gitBlob": "0ee1a061f1921f5e6327d2629fce0a902411a72b",
+      "bytes": 14924,
+      "sha256": "38c1fb7b122be9997758c8ee855d87f28014cf282f24d66d39f4e8d8b236d2af",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "workbench": {
+        "type": "public-toaster",
+        "name": [
+          "烤面包机",
+          "Toaster"
+        ],
+        "defaultSizeCm": [
+          28,
+          18,
+          18
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 200,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": true,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "utensil-fork",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-utensil-fork.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/utensil-fork.glb",
+      "gitBlob": "4adcaf69d596b3f67a193cd86ec9f4a3aff837ff",
+      "bytes": 15564,
+      "sha256": "9d74d1bd6689ff36eaaaf653b906e91a03a6a922f3bbfa70c643da212f89611e",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-utensil-fork",
+        "name": [
+          "餐叉",
+          "Fork"
+        ],
+        "defaultSizeCm": [
+          3,
+          1.5,
+          20
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 2000,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "utensil-spoon",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-utensil-spoon.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/utensil-spoon.glb",
+      "gitBlob": "4cc763117d959b0d54370040397dbca619fa1773",
+      "bytes": 16872,
+      "sha256": "6b32f7391dc898da4571059d4ecdc3baa0ad8962091445809adf657683fcbcb1",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-utensil-spoon",
+        "name": [
+          "餐匙",
+          "Spoon"
+        ],
+        "defaultSizeCm": [
+          4,
+          2,
+          20
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 1800,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    },
+    {
+      "id": "whisk",
+      "pack": "food-kit",
+      "path": "assets/models/kenney/food-kit-whisk.glb",
+      "download": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/food-kit/whisk.glb",
+      "gitBlob": "14eaee6d7683a37c252d5b8eaf861ebf44e052c1",
+      "bytes": 20996,
+      "sha256": "1945ecdd3abdb3ea75e8cef5359256d88d0348067bdd81493c483d1ae121c353",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/food-kit",
+      "workbench": {
+        "type": "public-whisk",
+        "name": [
+          "打蛋器",
+          "Whisk"
+        ],
+        "defaultSizeCm": [
+          7,
+          7,
+          29
+        ],
+        "dimensionsSource": "Editable simulation estimate; not measured",
+        "densityKgM3": 250,
+        "densitySource": "Simulation estimate",
+        "friction": 0.5,
+        "restitution": 0.015,
+        "collider": "hull",
+        "flatTop": false,
+        "connections": [],
+        "transform": "Center origin, normalize dimensions, rotate long utensils/pillow, bake texture palette to vertex colors; original GLB retained"
+      }
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "attachmentTargets": [],
+  "design": {
+    "version": 3,
+    "id": "test",
+    "name": [
+      "检查",
+      "Check"
+    ],
+    "cabinet": {
+      "id": "cabinet",
+      "kind": "desktop",
+      "width": 80,
+      "height": 74,
+      "depth": 40,
+      "thickness": 2
+    },
+    "shelves": [],
+    "objects": [
+      {
+        "id": "bottom",
+        "type": "box",
+        "category": "objects",
+        "name": [
+          "bottom",
+          "bottom"
+        ],
+        "size": [
+          15,
+          8,
+          15
+        ],
+        "position": [
+          -0.004484646342461929,
+          77.99009084701538,
+          -0.0017321037375950254
+        ],
+        "color": "#879db7",
+        "yaw": 0,
+        "fixed": false,
+        "quaternion": [
+          -1.3223058203948312e-7,
+          -0.00000101739408364665,
+          -8.806799201011017e-7,
+          1
+        ],
+        "simulationPose": true,
+        "supportId": null,
+        "parentId": null
+      },
+      {
+        "id": "offset",
+        "type": "box",
+        "category": "objects",
+        "name": [
+          "offset",
+          "offset"
+        ],
+        "size": [
+          15,
+          8,
+          15
+        ],
+        "position": [
+          18.628400564193726,
+          81.4946711063385,
+          0.010457130701979622
+        ],
+        "color": "#879db7",
+        "yaw": 0,
+        "fixed": false,
+        "quaternion": [
+          -0.00000768913741922006,
+          0.000007693807674513664,
+          -0.7070861458778381,
+          0.7071274518966675
+        ],
+        "simulationPose": true,
+        "supportId": null,
+        "parentId": null
+      }
+    ]
+  },
+  "physics": {
+    "engine": "Rapier",
+    "joints": 0,
+    "jointContactsEnabled": true,
+    "elapsed": 2.1333333333333306,
+    "bodies": 2,
+    "colliders": 8,
+    "sleeping": [
+      "bottom",
+      "offset"
+    ],
+    "poses": [
+      {
+        "id": "bottom",
+        "colliders": 1,
+        "position": {
+          "x": -0.00004484646342461929,
+          "y": 0.7799009084701538,
+          "z": -0.000017321037375950254
+        },
+        "rotation": {
+          "x": -1.3223058203948312e-7,
+          "y": -0.00000101739408364665,
+          "z": -8.806799201011017e-7,
+          "w": 1
+        },
+        "velocity": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "angularVelocity": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "id": "offset",
+        "colliders": 1,
+        "position": {
+          "x": 0.18628400564193726,
+          "y": 0.814946711063385,
+          "z": 0.00010457130701979622
+        },
+        "rotation": {
+          "x": -0.00000768913741922006,
+          "y": 0.000007693807674513664,
+          "z": -0.7070861458778381,
+          "w": 0.7071274518966675
+        },
+        "velocity": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "angularVelocity": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "running": true
+  },
+  "selected": "cabinet",
+  "ghost": null,
+  "engineering": false,
+  "gizmoVisible": false,
+  "visibleBounds": 0,
+  "issues": [],
+  "orbitEnabled": true,
+  "camera": {
+    "type": "perspective",
+    "fov": 32,
+    "near": 3.294487694094849,
+    "far": 3000,
+    "position": [
+      129.72032627504038,
+      273.8025220400647,
+      220.52455466756868
+    ],
+    "zoom": 1,
+    "target": [
+      0,
+      66.25,
+      0
+    ],
+    "sampleScale": {
+      "near": 48.517354902415946,
+      "far": 39.69601764743123
+    },
+    "controlsBound": true
+  },
+  "objects": [
+    {
+      "id": "bottom",
+      "pickScreen": [
+        456.98665650186524,
+        371.7641958585196
+      ],
+      "position": [
+        -0.004484646342461929,
+        77.99009084701538,
+        -0.0017321037375950254
+      ],
+      "screen": [
+        456.98665650186524,
+        371.7641958585196
+      ],
+      "envelope": [
+        15.00004461264557,
+        8.00003038732521,
+        15.000032637469403
+      ]
+    },
+    {
+      "id": "offset",
+      "pickScreen": [
+        530.8890330681494,
+        385.4187907066415
+      ],
+      "position": [
+        18.628400564193726,
+        81.4946711063385,
+        0.010457130701979622
+      ],
+      "screen": [
+        530.8890330681494,
+        385.4187907066415
+      ],
+      "envelope": [
+        8.001202538952223,
+        15.00046738819185,
+        15.000174143203248
+      ]
+    }
+  ],
+  "canvas": [
+    914,
+    825
+  ],
+  "renderer": {
+    "frame": 190,
+    "calls": 15,
+    "triangles": 7648,
+    "points": 0,
+    "lines": 0
+  },
+  "memory": {
+    "geometries": 16,
+    "textures": 6
+  }
+}

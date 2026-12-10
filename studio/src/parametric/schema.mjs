@@ -1,0 +1,36 @@
+// Pure data contract shared by the browser, local proxy and tests. No executable model code.
+const n=(value,min,max,zh,en)=>({default:value,min,max,name:[zh,en]});
+export const primitives=Object.freeze({
+ box:{name:['长方体','Box'],params:{width:n(8,.1,200,'宽度','Width'),height:n(8,.1,200,'高度','Height'),depth:n(8,.1,200,'深度','Depth'),rounding:n(.2,0,5,'圆角','Rounding')},geometry:'rounded-box',collider:'box'},
+ cylinder:{name:['圆柱体','Cylinder'],params:{radius:n(3,.1,100,'半径','Radius'),height:n(10,.1,200,'高度','Height')},geometry:'cylinder',collider:'cylinder'},
+ frustum:{name:['圆台','Frustum'],params:{radiusBottom:n(3,.1,100,'下半径','Bottom radius'),radiusTop:n(1.5,.1,100,'上半径','Top radius'),height:n(3,.1,200,'高度','Height')},geometry:'frustum',collider:'convex-hull'},
+ cone:{name:['圆锥体','Cone'],params:{radius:n(3,.1,100,'底半径','Base radius'),height:n(6,.1,200,'高度','Height')},geometry:'cone',collider:'convex-hull'},
+ ellipsoid:{name:['椭球体','Ellipsoid'],params:{radiusX:n(4,.1,100,'左右半径','Left/right radius'),radiusY:n(3,.1,100,'上下半径','Vertical radius'),radiusZ:n(3,.1,100,'前后半径','Front/back radius')},geometry:'ellipsoid',collider:'convex-hull'},
+ plate:{name:['薄板','Plate'],params:{width:n(10,.1,200,'宽度','Width'),height:n(8,.1,200,'高度','Height'),thickness:n(.3,.05,5,'厚度','Thickness')},geometry:'box',collider:'box'},
+});
+const finite=v=>typeof v==='number'&&Number.isFinite(v);
+function exact(o,keys,label){if(!o||typeof o!=='object'||Array.isArray(o)||Object.keys(o).some(k=>!keys.includes(k))||keys.some(k=>!Object.hasOwn(o,k)))throw Error(`${label}: 字段缺失或包含不支持的字段 / missing or unknown fields`);}
+function tuple(v,limit){if(!Array.isArray(v)||v.length!==3||!v.every(x=>finite(x)&&Math.abs(x)<=limit))throw Error('无效的位置或旋转 / Invalid transform');}
+export function defaultComponent(type='box',id='part-1'){const p=primitives[type];if(!p)throw Error('不支持的素材 / Unknown primitive');return {id,type,params:Object.fromEntries(Object.entries(p.params).map(([k,v])=>[k,v.default])),position:[0,4,0],rotation:[0,0,0],color:'#a1b7bf'};}
+export function rotationMatrix([x,y,z]){const a=Math.cos(x),b=Math.sin(x),c=Math.cos(y),d=Math.sin(y),e=Math.cos(z),f=Math.sin(z);return [[c*e,-c*f,d],[a*f+b*d*e,a*e-b*d*f,-b*c],[b*f-a*d*e,b*e+a*d*f,a*c]];}
+export function componentBounds(part){const {type,params:p,position,rotation}=part,r=rotationMatrix(rotation),min=[],max=[];
+ for(let i=0;i<3;i++){
+  if(['cylinder','frustum','cone'].includes(type)){const h=p.height,rb=p.radiusBottom??p.radius,rt=type==='cone'?0:p.radiusTop??p.radius,circle=Math.sqrt(Math.max(0,1-r[i][1]**2)),top=r[i][1]*h/2,bottom=-top;min[i]=position[i]+Math.min(top-rt*circle,bottom-rb*circle);max[i]=position[i]+Math.max(top+rt*circle,bottom+rb*circle);}
+  else {const half=type==='ellipsoid'?[p.radiusX,p.radiusY,p.radiusZ]:[p.width/2,p.height/2,(p.depth??p.thickness)/2],extent=type==='ellipsoid'?Math.sqrt(r[i].reduce((sum,v,j)=>sum+(v*half[j])**2,0)):r[i].reduce((sum,v,j)=>sum+Math.abs(v)*half[j],0);min[i]=position[i]-extent;max[i]=position[i]+extent;}
+ }return {min,max};
+}
+export function modelBounds(model){const b=model.components.map(componentBounds),min=[0,1,2].map(i=>Math.min(...b.map(v=>v.min[i]))),max=[0,1,2].map(i=>Math.max(...b.map(v=>v.max[i])));return {min,max,size:max.map((v,i)=>v-min[i]),centre:min.map((v,i)=>(v+max[i])/2)};}
+export function validateModel(input){exact(input,['schemaVersion','name','unit','components','dimensionsConfirmed','uncertainties'],'模型 / Model');
+ if(input.schemaVersion!==1||input.unit!=='cm'||typeof input.name!=='string'||!input.name.trim()||input.name.length>80||typeof input.dimensionsConfirmed!=='boolean'||!Array.isArray(input.components)||input.components.length<1||input.components.length>12||!Array.isArray(input.uncertainties)||input.uncertainties.length>8||!input.uncertainties.every(s=>typeof s==='string'&&s.length<=180))throw Error('无效的组合模型 / Invalid composite model');
+ const model=structuredClone(input),ids=new Set();for(const part of model.components){exact(part,['id','type','params','position','rotation','color'],'部件 / Component');if(typeof part.id!=='string'||!/^[-a-zA-Z0-9_]{1,40}$/.test(part.id)||ids.has(part.id)||!Object.hasOwn(primitives,part.type))throw Error('部件编号重复或素材未开放 / Duplicate ID or unsupported primitive');ids.add(part.id);const spec=primitives[part.type];exact(part.params,Object.keys(spec.params),'参数 / Parameters');for(const [k,s]of Object.entries(spec.params)){const v=part.params[k];if(!finite(v)||v<s.min||v>s.max)throw Error(`参数超出范围 / Parameter out of range: ${k}`);}if(part.type==='box'&&part.params.rounding>Math.min(part.params.width,part.params.height,part.params.depth)/2)throw Error('圆角超过部件尺寸 / Rounding exceeds dimensions');tuple(part.position,300);tuple(part.rotation,Math.PI*2);if(typeof part.color!=='string'||!/^#[0-9a-f]{6}$/i.test(part.color))throw Error('无效颜色 / Invalid colour');}
+ const b=modelBounds(model);if(!b.size.every(v=>finite(v)&&v>=.05&&v<=300))throw Error('整体尺寸超出范围 / Overall dimensions out of range');
+ // Canonical object origin is bottom centre; components still use their own geometry centres.
+ for(const c of model.components)c.position=c.position.map((v,i)=>v-(i===1?b.min[i]:b.centre[i]));return model;
+}
+export function scaleModel(model,factor){if(!finite(factor)||factor<=0)throw Error('无效缩放 / Invalid scale');const next=structuredClone(model);for(const c of next.components){c.position=c.position.map(v=>v*factor);for(const k of Object.keys(c.params))c.params[k]*=factor;}next.dimensionsConfirmed=false;return validateModel(next);}
+export function bottleExample(){return validateModel({schemaVersion:1,name:'矿泉水瓶 / Water bottle',unit:'cm',dimensionsConfirmed:false,uncertainties:['演示尺寸，未从照片测量 / Demonstration dimensions, not photo measurements.'],components:[
+ {id:'body',type:'cylinder',params:{radius:3.25,height:16},position:[0,8,0],rotation:[0,0,0],color:'#b3d1dd'},
+ {id:'shoulder',type:'frustum',params:{radiusBottom:3.25,radiusTop:1.4,height:3},position:[0,17.5,0],rotation:[0,0,0],color:'#b3d1dd'},
+ {id:'cap',type:'cylinder',params:{radius:1.4,height:1.5},position:[0,19.75,0],rotation:[0,0,0],color:'#648fca'},
+ ]});}
+export const modelSchema={type:'object',additionalProperties:false,required:['schemaVersion','name','unit','components','dimensionsConfirmed','uncertainties'],properties:{schemaVersion:{const:1},name:{type:'string',minLength:1,maxLength:80},unit:{const:'cm'},dimensionsConfirmed:{type:'boolean'},uncertainties:{type:'array',maxItems:8,items:{type:'string',maxLength:180}},components:{type:'array',minItems:1,maxItems:12,items:{anyOf:Object.entries(primitives).map(([type,s])=>({type:'object',additionalProperties:false,required:['id','type','params','position','rotation','color'],properties:{id:{type:'string',pattern:'^[-a-zA-Z0-9_]{1,40}$'},type:{const:type},params:{type:'object',additionalProperties:false,required:Object.keys(s.params),properties:Object.fromEntries(Object.entries(s.params).map(([k,v])=>[k,{type:'number',minimum:v.min,maximum:v.max}]))},position:{type:'array',minItems:3,maxItems:3,items:{type:'number',minimum:-300,maximum:300}},rotation:{type:'array',minItems:3,maxItems:3,items:{type:'number',minimum:-Math.PI*2,maximum:Math.PI*2}},color:{type:'string',pattern:'^#[0-9a-fA-F]{6}$'}}}))}}}};

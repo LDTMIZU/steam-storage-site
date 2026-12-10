@@ -1,0 +1,357 @@
+[
+  {
+    "name": "bottle-unsplash.jpg",
+    "elapsed": 4049,
+    "metrics": {
+      "model": "onnx-community/mobilenet_v2_1.0_224",
+      "revision": "c5903ea5f5bb219f02c85a778af0fedf14f502d8",
+      "dtype": "q8",
+      "backend": "webgpu",
+      "fallback": "",
+      "coldMs": 2680.5,
+      "inferenceMs": 534.8999999910593,
+      "totalMs": 3215.3999999910593,
+      "files": [
+        {
+          "file": "config.json",
+          "bytes": 69787,
+          "bundled": true,
+          "cached": false
+        },
+        {
+          "file": "preprocessor_config.json",
+          "bytes": 408,
+          "bundled": true,
+          "cached": false
+        },
+        {
+          "file": "onnx/model_quantized.onnx",
+          "bytes": 3696179,
+          "bundled": true,
+          "cached": false
+        }
+      ],
+      "worker": true,
+      "results": [
+        {
+          "label": "spotlight, spot",
+          "score": 0.108101487159729
+        },
+        {
+          "label": "chain",
+          "score": 0.04320046678185463
+        },
+        {
+          "label": "lampshade, lamp shade",
+          "score": 0.03504585102200508
+        },
+        {
+          "label": "window shade",
+          "score": 0.026229072362184525
+        },
+        {
+          "label": "balloon",
+          "score": 0.020373603329062462
+        }
+      ],
+      "analysis": {
+        "ratio": 0.48424068767908307,
+        "color": "#4e6f59",
+        "outlineReliable": true,
+        "foregroundFraction": 0.22965542521994134,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 100,
+          "h": 100
+        }
+      }
+    },
+    "modelGenerated": false,
+    "error": "未能可靠识别为当前支持的物品。请裁切单个完整物品重试，或明确手动选择模板。"
+  },
+  {
+    "name": "mouse-unsplash.jpg",
+    "elapsed": 3511,
+    "metrics": {
+      "model": "onnx-community/mobilenet_v2_1.0_224",
+      "revision": "c5903ea5f5bb219f02c85a778af0fedf14f502d8",
+      "dtype": "q8",
+      "backend": "webgpu",
+      "fallback": "",
+      "coldMs": 2632.2000000029802,
+      "inferenceMs": 519,
+      "totalMs": 3151.2999999970198,
+      "files": [
+        {
+          "file": "config.json",
+          "bytes": 69787,
+          "bundled": true,
+          "cached": true
+        },
+        {
+          "file": "preprocessor_config.json",
+          "bytes": 408,
+          "bundled": true,
+          "cached": true
+        },
+        {
+          "file": "onnx/model_quantized.onnx",
+          "bytes": 3696179,
+          "bundled": true,
+          "cached": true
+        }
+      ],
+      "worker": true,
+      "results": [
+        {
+          "label": "spotlight, spot",
+          "score": 0.09015017747879028
+        },
+        {
+          "label": "chain",
+          "score": 0.03989282622933388
+        },
+        {
+          "label": "balloon",
+          "score": 0.038640622049570084
+        },
+        {
+          "label": "window shade",
+          "score": 0.03179715946316719
+        },
+        {
+          "label": "window screen",
+          "score": 0.025477932766079903
+        }
+      ],
+      "analysis": {
+        "ratio": 1.6849315068493151,
+        "color": "#a19b8e",
+        "outlineReliable": true,
+        "foregroundFraction": 0.20825674019607843,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 100,
+          "h": 100
+        }
+      }
+    },
+    "modelGenerated": false,
+    "error": "未能可靠识别为当前支持的物品。请裁切单个完整物品重试，或明确手动选择模板。"
+  },
+  {
+    "name": "book-unsplash.jpg",
+    "elapsed": 3457,
+    "metrics": {
+      "model": "onnx-community/mobilenet_v2_1.0_224",
+      "revision": "c5903ea5f5bb219f02c85a778af0fedf14f502d8",
+      "dtype": "q8",
+      "backend": "webgpu",
+      "fallback": "",
+      "coldMs": 2602.6000000089407,
+      "inferenceMs": 513,
+      "totalMs": 3115.6000000089407,
+      "files": [
+        {
+          "file": "config.json",
+          "bytes": 69787,
+          "bundled": true,
+          "cached": true
+        },
+        {
+          "file": "preprocessor_config.json",
+          "bytes": 408,
+          "bundled": true,
+          "cached": true
+        },
+        {
+          "file": "onnx/model_quantized.onnx",
+          "bytes": 3696179,
+          "bundled": true,
+          "cached": true
+        }
+      ],
+      "worker": true,
+      "results": [
+        {
+          "label": "spotlight, spot",
+          "score": 0.2763667404651642
+        },
+        {
+          "label": "matchstick",
+          "score": 0.0833929106593132
+        },
+        {
+          "label": "lampshade, lamp shade",
+          "score": 0.019310956820845604
+        },
+        {
+          "label": "hair spray",
+          "score": 0.01741410605609417
+        },
+        {
+          "label": "lighter, light, igniter, ignitor",
+          "score": 0.015748297795653343
+        }
+      ],
+      "analysis": {
+        "ratio": 0.666015625,
+        "color": "#100d08",
+        "outlineReliable": false,
+        "foregroundFraction": 0.35754215542521994,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 100,
+          "h": 100
+        }
+      }
+    },
+    "modelGenerated": false,
+    "error": "未能可靠识别为当前支持的物品。请裁切单个完整物品重试，或明确手动选择模板。"
+  },
+  {
+    "name": "box-unsplash.jpg",
+    "elapsed": 3514,
+    "metrics": {
+      "model": "onnx-community/mobilenet_v2_1.0_224",
+      "revision": "c5903ea5f5bb219f02c85a778af0fedf14f502d8",
+      "dtype": "q8",
+      "backend": "webgpu",
+      "fallback": "",
+      "coldMs": 2632.800000011921,
+      "inferenceMs": 502.5,
+      "totalMs": 3135.300000011921,
+      "files": [
+        {
+          "file": "config.json",
+          "bytes": 69787,
+          "bundled": true,
+          "cached": true
+        },
+        {
+          "file": "preprocessor_config.json",
+          "bytes": 408,
+          "bundled": true,
+          "cached": true
+        },
+        {
+          "file": "onnx/model_quantized.onnx",
+          "bytes": 3696179,
+          "bundled": true,
+          "cached": true
+        }
+      ],
+      "worker": true,
+      "results": [
+        {
+          "label": "switch, electric switch, electrical switch",
+          "score": 0.05064648389816284
+        },
+        {
+          "label": "fire screen, fireguard",
+          "score": 0.04487337917089462
+        },
+        {
+          "label": "Siamese cat, Siamese",
+          "score": 0.02381168305873871
+        },
+        {
+          "label": "buckle",
+          "score": 0.023385053500533104
+        },
+        {
+          "label": "spotlight, spot",
+          "score": 0.021035602316260338
+        }
+      ],
+      "analysis": {
+        "ratio": 1.1434262948207172,
+        "color": "#f24d4b",
+        "outlineReliable": true,
+        "foregroundFraction": 0.24689327485380116,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 100,
+          "h": 100
+        }
+      }
+    },
+    "modelGenerated": false,
+    "error": "未能可靠识别为当前支持的物品。请裁切单个完整物品重试，或明确手动选择模板。"
+  },
+  {
+    "name": "unsupported-dog.jpg",
+    "elapsed": 3488,
+    "metrics": {
+      "model": "onnx-community/mobilenet_v2_1.0_224",
+      "revision": "c5903ea5f5bb219f02c85a778af0fedf14f502d8",
+      "dtype": "q8",
+      "backend": "webgpu",
+      "fallback": "",
+      "coldMs": 2617.9000000059605,
+      "inferenceMs": 498.3999999910593,
+      "totalMs": 3116.2999999970198,
+      "files": [
+        {
+          "file": "config.json",
+          "bytes": 69787,
+          "bundled": true,
+          "cached": true
+        },
+        {
+          "file": "preprocessor_config.json",
+          "bytes": 408,
+          "bundled": true,
+          "cached": true
+        },
+        {
+          "file": "onnx/model_quantized.onnx",
+          "bytes": 3696179,
+          "bundled": true,
+          "cached": true
+        }
+      ],
+      "worker": true,
+      "results": [
+        {
+          "label": "balloon",
+          "score": 0.09040903300046921
+        },
+        {
+          "label": "spotlight, spot",
+          "score": 0.07650300860404968
+        },
+        {
+          "label": "spider web, spider's web",
+          "score": 0.030776336789131165
+        },
+        {
+          "label": "chain",
+          "score": 0.027957256883382797
+        },
+        {
+          "label": "hand-held computer, hand-held microcomputer",
+          "score": 0.027868228033185005
+        }
+      ],
+      "analysis": {
+        "ratio": 1.2736318407960199,
+        "color": "#bebbbe",
+        "outlineReliable": false,
+        "foregroundFraction": 0.3568097014925373,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 100,
+          "h": 100
+        }
+      }
+    },
+    "modelGenerated": false,
+    "error": "未能可靠识别为当前支持的物品。请裁切单个完整物品重试，或明确手动选择模板。"
+  }
+]

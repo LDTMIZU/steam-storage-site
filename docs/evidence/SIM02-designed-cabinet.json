@@ -1,0 +1,212 @@
+{
+  "version": 2,
+  "id": "cabinet-study",
+  "name": [
+    "从物品到空间 · 我的收纳方案",
+    "从物品到空间 · 我的收纳方案"
+  ],
+  "cabinet": {
+    "id": "cabinet",
+    "width": 100,
+    "height": 140,
+    "depth": 46,
+    "thickness": 2
+  },
+  "shelves": [
+    {
+      "id": "shelf-35d91581-3e68-4516-a9f7-1ee3021d9865",
+      "name": [
+        "层板 01",
+        "Shelf 01"
+      ],
+      "height": 46
+    },
+    {
+      "id": "shelf-c68d3ca7-3a5a-482e-99b8-b420bd9aad14",
+      "name": [
+        "层板 02",
+        "Shelf 02"
+      ],
+      "height": 92
+    }
+  ],
+  "objects": [
+    {
+      "type": "box",
+      "name": [
+        "规则盒体 01",
+        "Box 01"
+      ],
+      "size": [
+        26,
+        18,
+        22
+      ],
+      "color": "#7995b6",
+      "category": "objects",
+      "id": "box-c74b115f-a666-47a6-9937-fd6856e23c72",
+      "position": [
+        -27,
+        11,
+        5
+      ],
+      "yaw": 0,
+      "supportId": null
+    },
+    {
+      "type": "cylinder",
+      "name": [
+        "圆柱罐 01",
+        "Canister 01"
+      ],
+      "size": [
+        16,
+        25,
+        16
+      ],
+      "color": "#91a585",
+      "category": "objects",
+      "id": "cylinder-31d7f64c-c718-4e71-a61e-442f7d0f44a4",
+      "position": [
+        10,
+        14.5,
+        5
+      ],
+      "yaw": 0,
+      "supportId": null
+    },
+    {
+      "type": "mug",
+      "name": [
+        "带柄杯子 01",
+        "Handled mug 01"
+      ],
+      "size": [
+        15,
+        13,
+        11
+      ],
+      "color": "#c5917e",
+      "category": "objects",
+      "id": "mug-ef0fe0c4-c5a5-43d3-9c77-285123ed40c5",
+      "position": [
+        32,
+        8.5,
+        5
+      ],
+      "yaw": 0,
+      "supportId": null
+    },
+    {
+      "type": "container",
+      "name": [
+        "开放容器 01",
+        "Open container 01"
+      ],
+      "size": [
+        28,
+        12,
+        24
+      ],
+      "color": "#ba8c72",
+      "category": "objects",
+      "id": "container-1c307831-b0d5-449c-a135-eaf5a155b8f4",
+      "position": [
+        -26,
+        53,
+        3
+      ],
+      "yaw": 0,
+      "supportId": null
+    },
+    {
+      "type": "book",
+      "name": [
+        "书籍 01",
+        "Book 01"
+      ],
+      "size": [
+        5,
+        26,
+        19
+      ],
+      "color": "#7d9689",
+      "category": "objects",
+      "id": "book-cc01184e-adfd-4891-9072-c783c20fb2de",
+      "position": [
+        0,
+        60,
+        3
+      ],
+      "yaw": 0,
+      "supportId": null
+    },
+    {
+      "type": "pouch",
+      "name": [
+        "柔性包装 01",
+        "Soft pouch 01"
+      ],
+      "size": [
+        18,
+        24,
+        9
+      ],
+      "color": "#c9b783",
+      "category": "objects",
+      "id": "pouch-c6948ef5-9e13-4a9e-9f1d-c7673aba8787",
+      "position": [
+        25,
+        59,
+        3
+      ],
+      "yaw": 0,
+      "supportId": null
+    },
+    {
+      "type": "ring",
+      "name": [
+        "环形物品 01",
+        "Tape roll 01"
+      ],
+      "size": [
+        20,
+        20,
+        7
+      ],
+      "innerDiameter": 10,
+      "color": "#cca15c",
+      "category": "objects",
+      "id": "ring-a4b257ab-215d-4b45-b3b9-69107b12e767",
+      "position": [
+        -28,
+        103,
+        5
+      ],
+      "yaw": 0,
+      "supportId": null
+    },
+    {
+      "type": "clothes",
+      "name": [
+        "折叠衣物 01",
+        "Folded clothes 01"
+      ],
+      "size": [
+        28,
+        9,
+        24
+      ],
+      "color": "#9da8bd",
+      "category": "objects",
+      "id": "clothes-76e925c5-9d71-4d09-a7d3-8b9fae1fc7c1",
+      "position": [
+        12,
+        97.5,
+        3
+      ],
+      "yaw": 0,
+      "supportId": null
+    }
+  ]
+}
