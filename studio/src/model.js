@@ -5,7 +5,7 @@ import {spaceKind,spaceName,spaceInterior,hasShelves,spaceTypes,spaceParts} from
 import {rotatedSize,rotationOf} from './rotation';
 import {organiserCatalog,organiserSurfaces} from './organisers';
 import {publicCatalog,publicDefinition} from './public-catalog';
-import {stageItem,outsideTarget} from './staging';
+import {stageItem,outsideTarget,stagingBounds} from './staging';
 import {dailyCatalog} from './daily';
 import {isBoxContainer,containerSurface,partBounds} from './collision-shapes';
 export const catalog = [
@@ -50,7 +50,7 @@ export function overlaps(a,b){return a.min.every((v,i)=>v<b.max[i]-.03&&a.max[i]
 export const interior=spaceInterior;
 export function shelfBounds(c,s){const a=interior(c);return {min:[a.min[0],s.height-c.thickness/2,a.min[2]],max:[a.max[0],s.height+c.thickness/2,a.max[2]]};}
 function flatPose(o){const q=rotationOf(o),{x,y,z,w}=q;return Math.max(Math.abs(2*x*y+2*z*w),Math.abs(1-2*x*x-2*z*z),Math.abs(2*y*z-2*x*w))>.9995;}
-export function surfaces(d,exclude){const c=d.cabinet,a=interior(c);return [{id:'staging-ground',height:-.6,min:[-14000,-.6,c.depth/2+1],max:[14000,10000,14000]},...(spaceKind(c)==='wall'?[]:[{id:'base',height:a.min[1],min:a.min,max:a.max}]),...d.shelves.map(s=>({id:s.id,height:s.height+c.thickness/2,min:a.min,max:a.max})),...d.objects.filter(o=>o.id!==exclude&&!o.pending&&!o.connection&&!o.installation).flatMap(o=>{const extra=organiserSurfaces(o);if(extra.length)return extra;const inside=containerSurface(o);if(inside)return [inside];if(((['box','book','notebook','clothes'].includes(o.type)||publicDefinition(o)?.flatTop)||(['tshirt','towel'].includes(o.type)&&o.state==='folded')||(o.type==='carton'&&o.state==='flat'))&&flatPose(o)){const b=bounds(o);return [{id:o.id,height:b.max[1],min:b.min,max:b.max}];}return [];})].sort((a,b)=>a.height-b.height);}
+export function surfaces(d,exclude){const c=d.cabinet,a=interior(c),sb=stagingBounds(c);return [{id:'staging-ground',height:sb.floor,min:[sb.minX,sb.floor,sb.minZ],max:[sb.maxX,10000,sb.maxZ]},...(spaceKind(c)==='wall'?[]:[{id:'base',height:a.min[1],min:a.min,max:a.max}]),...d.shelves.map(s=>({id:s.id,height:s.height+c.thickness/2,min:a.min,max:a.max})),...d.objects.filter(o=>o.id!==exclude&&!o.pending&&!o.connection&&!o.installation).flatMap(o=>{const extra=organiserSurfaces(o);if(extra.length)return extra;const inside=containerSurface(o);if(inside)return [inside];if(((['box','book','notebook','clothes'].includes(o.type)||publicDefinition(o)?.flatTop)||(['tshirt','towel'].includes(o.type)&&o.state==='folded')||(o.type==='carton'&&o.state==='flat'))&&flatPose(o)){const b=bounds(o);return [{id:o.id,height:b.max[1],min:b.min,max:b.max}];}return [];})].sort((a,b)=>a.height-b.height);}
 export function supported(o,d){const b=bounds(o);return surfaces(d,o.id).find(s=>Math.abs(b.min[1]-s.height)<.15&&[0,2].every(i=>b.min[i]>=s.min[i]-.03&&b.max[i]<=s.max[i]+.03));}
 export function validate(d,onlyId=null){
   const {cabinet:c,shelves}=d,objects=d.objects.filter(o=>!o.pending),a=interior(c),issues=[];

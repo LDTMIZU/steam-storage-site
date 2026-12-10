@@ -114,7 +114,7 @@
 | `docs/SIM02_EDITOR.md`、`docs/ITERATION_LOG.md` | 交付、设计决定、限制与迭代记录 |
 | `docs/evidence/SIM02-*`、`tmp/studio-SIM02-*.cjs` | 浏览器截图、设计数据及测试证据 |
 
-`simulate.html` 及公共导航适配入口本轮无需改变；它们继续加载原位置的工作台产物。开发时编辑 `studio/src/`，之后双击 `studio/build.cmd` 重建。依赖需要重装时，在 studio 目录运行 `npm ci`。
+`simulate.html` 及公共导航适配入口本轮无需改变；它们继续加载原位置的工作台产物。开发时编辑 `studio/src/`，之后双击 `studio/build.cmd` 重建。依赖需要重装时，在 studio 目录运行 `pnpm install`。
 
 新增直接依赖只有 `@radix-ui/react-tabs` 与 `@radix-ui/react-collapsible`；RoomEnvironment 和几何合并工具来自已安装的 Three.js，无外部纹理请求或新物理引擎。
 

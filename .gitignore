@@ -8,8 +8,8 @@ build/
 tmp/
 .screenshots/
 
-# 超大文献 PDF 仅在本地保留，不进仓库
-知识库/文献/Mindstorms_Papert_1980.pdf
+# 文献 PDF 仅在本地保留，不进仓库
+知识库/**/*.pdf
 
 # 历史版本备份已移至项目外，仅保留索引说明
 prototype-versions/*

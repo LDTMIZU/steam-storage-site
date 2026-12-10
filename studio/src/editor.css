@@ -30,3 +30,9 @@ html[data-text-size="large"] .st-v2 .st-inspector{width:305px}html[data-text-siz
 .st-notice{pointer-events:none}
 
 .st-batch{font-size:11px;margin:8px 0}.st-batch>div{display:flex;gap:4px;margin-top:6px}.st-batch button,.st-batch input{border:1px solid var(--border,#d7d5ce);border-radius:4px;padding:4px;background:transparent;width:36px}.st-batch button[aria-pressed=true]{background:#dce6fa;color:#174cff}.st-batch input{width:42px}
+.st-zone-hud{position:absolute;left:50%;top:18px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-size:11px;font-weight:500;line-height:1.3;pointer-events:none;z-index:15;box-shadow:0 4px 16px #00000014;backdrop-filter:blur(6px);border:1px solid transparent;transition:background .15s,border-color .15s,color .15s}
+.st-zone-hud[data-scope="internal"]{background:#eef4ffeb;border-color:#9bb9ff;color:#143ea8}
+.st-zone-hud[data-scope="external"]{background:#fbf5e8eb;border-color:#dfc28c;color:#7a5417}
+.st-zone-hud[data-valid="false"]{background:#fdeeedeb;border-color:#e89b94;color:#a82d24}
+.st-zone-hud-dot{width:7px;height:7px;border-radius:999px;flex:none;background:currentColor}
+.st-zone-hud small{font-weight:400;opacity:.82;font-size:10px}
