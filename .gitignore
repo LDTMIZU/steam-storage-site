@@ -15,6 +15,9 @@ tmp/
 prototype-versions/*
 !prototype-versions/README.md
 
+# 生成物：本地识别 worker 由 studio/build-local-vision.mjs 生成，不入库
+assets/local-vision/worker-source.js
+
 # 本地工作记录
 .workbuddy/
 sessions/
